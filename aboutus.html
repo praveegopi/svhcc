@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  
+  <!-- Updated SEO Meta Tags based on Blueprint -->
+  <title>About SV Heart Care Hospital | Dr. AV Subbarao's Legacy in Rajahmundry</title>
+  <meta name="description" content="Founded in 1985, SV Heart Care is Rajahmundry’s first private heart hospital. Discover our 40-year mission of ethical, affordable, and honest cardiac care.">
+  <meta name="keywords" content="about SV heart care, Dr AV Subbarao cardiologist, trustworthy doctor Rajahmundry, low cost 2D Echo Rajahmundry, ethical diagnosis, heart hospital Syamala Nagar">
+   
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+   
+  <!-- Updated E-E-A-T & LocalBusiness Schema -->
+  <script type="application/ld+json">
+  {
+   "@context": "https://schema.org",
+   "@type": ["AboutPage", "LocalBusiness", "MedicalOrganization", "Hospital"],
+   "name": "SV Heart Care Centre",
+   "foundingDate": "1985", 
+   "founder": {
+     "@type": "Person",
+     "name": "Dr. Ankala V. Subbarao",
+     "jobTitle": "Senior Interventional Cardiologist",
+     "alumniOf": "PGIMER Chandigarh"
+   },
+   "description": "Founded in 1985, SV Heart Care is Rajahmundry’s first private heart hospital providing ethical, affordable, and honest cardiac care to the common man.",
+   "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Behind RTC Complex, Syamala Nagar",
+     "addressLocality": "Rajahmundry",
+     "addressRegion": "Andhra Pradesh",
+     "addressCountry": "IN"
+   },
+   "areaServed": ["Rajahmundry", "Kadiam", "Ravulapalem", "Anaparthi", "Kovvur", "Dowleswaram", "Mandapeta", "Konaseema"],
+   "url": "https://www.svheartcare.com/about-sv-heart-care-rajahmundry"
+  }
+  </script>
+
+  <style>
+    /* Shared Critical CSS */
+    :root { --primary-blue: #004B87; --accent-red: #E63946; --light-bg: #F8F9FA; --text-dark: #1D3557; --white: #FFFFFF; }
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+    body { color: var(--text-dark); line-height: 1.7; background: var(--white); }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+     
+    /* Navigation */
+    header { position: sticky; top: 0; background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.1); z-index: 1000; }
+    .nav-wrapper { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; }
+    .logo { font-size: 24px; font-weight: 800; color: var(--primary-blue); }
+    .nav-links { display: flex; gap: 20px; font-weight: 600; }
+     
+    /* Buttons */
+    .btn { padding: 12px 24px; border-radius: 6px; font-weight: 600; display: inline-block; cursor: pointer; transition: all 0.3s ease; }
+    .btn-red { background: var(--accent-red); color: var(--white); }
+    .btn-red:hover { background: #C1121F; transform: translateY(-2px); }
+
+    /* Page specific CSS */
+    .about-hero { background: linear-gradient(rgba(0, 75, 135, 0.9), rgba(0, 75, 135, 0.9)), url('https://placehold.co/1920x600/004B87/ffffff?text=Hospital+Building') center/cover; color: var(--white); padding: 80px 0; text-align: center; }
+    .about-hero h1 { font-size: 3rem; margin-bottom: 20px; padding: 0 20px;}
+     
+    .story-section { display: flex; gap: 50px; padding: 80px 0; align-items: flex-start; }
+    .story-content { flex: 1; }
+    .story-content h2 { color: var(--primary-blue); font-size: 2.2rem; margin-bottom: 20px; }
+    
+    .story-image { flex: 1; position: sticky; top: 100px; }
+    .story-image img { width: 100%; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); display: block; margin-bottom: 20px; }
+
+    /* Custom Bullet Lists for Ethical Copy */
+    .feature-list { list-style: none; margin-top: 20px; }
+    .feature-list li { position: relative; padding-left: 35px; margin-bottom: 20px; font-size: 1.1rem; }
+    .feature-list li::before { content: '❤️'; position: absolute; left: 0; top: 2px; font-size: 1.2rem; }
+
+    /* Layout Sections */
+    .content-section { padding: 60px 0; }
+    .bg-light { background: var(--light-bg); border-radius: 15px; padding: 60px 40px !important; margin: 40px 0; }
+    .content-section h2 { color: var(--primary-blue); font-size: 2.2rem; margin-bottom: 15px; }
+    .content-section p.subtitle { font-size: 1.2rem; font-weight: 600; color: var(--accent-red); margin-bottom: 30px; }
+
+    /* Visual Timeline Graphic */
+    .timeline { border-left: 4px solid var(--primary-blue); margin: 30px 0 0 15px; padding-left: 30px; }
+    .timeline-item { position: relative; margin-bottom: 30px; }
+    .timeline-item:last-child { margin-bottom: 0; }
+    .timeline-item::before { content: ''; position: absolute; left: -41px; top: 5px; width: 18px; height: 18px; border-radius: 50%; background: var(--accent-red); border: 4px solid var(--white); box-shadow: 0 0 0 2px var(--primary-blue); }
+    .timeline-year { font-weight: 800; color: var(--primary-blue); font-size: 1.3rem; margin-bottom: 5px; }
+    .timeline-text { font-size: 1.05rem; color: var(--text-dark); }
+
+    /* Trust Link */
+    .trust-link { color: var(--accent-red); font-weight: 800; text-decoration: underline; transition: color 0.3s ease; }
+    .trust-link:hover { color: var(--primary-blue); }
+
+    @media(max-width: 768px) {
+      .nav-links { display: none; }
+      .story-section { flex-direction: column-reverse; }
+      .about-hero h1 { font-size: 2.2rem; }
+      .story-image { position: static; }
+      .bg-light { padding: 40px 20px !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo"><span style="color: var(--accent-red);">❤️ SV</span> Heart Care</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about-sv-heart-care-rajahmundry.html" style="color: var(--accent-red);">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="heart-surgery-second-opinion-rajahmundry.html">Second Opinion</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section (The H1) -->
+  <section class="about-hero">
+    <div class="container">
+      <h1>Built on Trust, Not Targets: The Story of SV Heart Care.</h1>
+    </div>
+  </section>
+
+  <!-- Two Column Layout: Story & Image/Timeline -->
+  <section class="container story-section">
+    
+    <!-- Left Column: Content -->
+    <div class="story-content">
+      
+      <!-- Intro Story -->
+      <h2>The Heart of Rajahmundry</h2>
+      <p style="margin-bottom: 20px; font-size: 1.15rem;">In 1985, <strong>Dr. Ankala V. Subbarao</strong> returned to his roots in Andhra Pradesh with a simple but powerful vision: To provide world-class heart care to the common man.</p>
+      
+      <p style="margin-bottom: 30px; font-size: 1.15rem;">At a time when advanced cardiology was only available in big metros at astronomical prices, SV Heart Care Centre became the first private superspeciality heart hospital in the state. Today, backed by <a href="https://www.justdial.com/Rajahmundry/S-V-Heart-Care-Centre-Behind-Rtc-Complexopp-Shashirekha-Type-Institute-Syamala-Nagar/9999PX883-X883-1238062747N6F3X3-DC_BZDET" target="_blank" rel="noopener noreferrer" class="trust-link">45 Years of Experience</a>, we stand as a beacon of medical integrity.</p>
+
+      <!-- Section 1 -->
+      <div class="content-section">
+        <h2>Why We Are Different from Corporate Hospitals</h2>
+        <p class="subtitle">In a world of corporate healthcare where 'money comes first,' we remain a patient-first institution.</p>
+        
+        <ul class="feature-list">
+          <li><strong>The Gold Standard of Expertise:</strong> Our founder, Dr. AV Subbarao, is a Gold Medalist from PGIMER Chandigarh. He didn't build this hospital to create a business empire; he built it to save lives in his home region of East Godavari.</li>
+          <li><strong>Ethical Diagnosis:</strong> We are famous across Kovvur, Dowleswaram, and Mandapeta for one thing: <em>Honesty</em>. If you don't need surgery, we will tell you. If a low-cost medicine works better than a costly procedure, that is what we prescribe.</li>
+          <li><strong>A Healing Environment:</strong> From our specialized cardiac ICU to our peaceful Koi fish pond and green atrium, we believe a calm mind helps a heart heal faster.</li>
+        </ul>
+      </div>
+
+      <!-- Section 2 -->
+      <div class="content-section bg-light">
+        <h2>Serving the Common Man Since 1985</h2>
+        <p class="subtitle">We are proud to be known as the 'Poor People’s Cardiologist' and the most trusted family heart specialist in Rajahmundry.</p>
+        
+        <ul class="feature-list">
+          <li><strong>Affordable for All:</strong> Our fees are kept low so that a farmer from Konaseema or a worker from Jampeta can access the same high-end 2D Echo and TMT technology as a wealthy businessman.</li>
+          <li><strong>No Unnecessary Testing:</strong> We don't 'suck blood' with unnecessary bills. Every test performed at our Syamala Nagar facility is strictly required for your diagnosis.</li>
+        </ul>
+      </div>
+
+      <!-- Section 3 (SEO Secret Area) -->
+      <div class="content-section" style="padding-top: 0;">
+        <h2>Our Location - The Hub of Heart Health</h2>
+        <p style="font-size: 1.15rem; margin-bottom: 15px;">Conveniently located behind the RTC Complex, we have spent nearly 40 years serving the local neighborhoods of Danavaipeta, Prakash Nagar, and Aryapuram. We aren't just a hospital; we are a landmark of health for the city of Rajahmundry.</p>
+        
+        <p style="font-size: 1.15rem;"><strong>Serving Our Neighbors:</strong> We are deeply honored to be the trusted cardiology destination for families traveling from nearby communities like <strong>Kadiam, Ravulapalem, and Anaparthi</strong>. When you are looking for an honest and trustworthy doctor, our doors are always open.</p>
+      </div>
+
+    </div>
+
+    <!-- Right Column: Image & Timeline Graphics -->
+    <div class="story-image">
+      <!-- Web Developer Requirement 1: Founder Image & Alt-Text -->
+      <img src="https://placehold.co/600x650/004B87/ffffff?text=Professional+Photo:+Dr.+AV+Subbarao" alt="Dr. AV Subbarao - Best Cardiologist in Rajahmundry" loading="lazy">
+      
+      <!-- Web Developer Requirement 2: Visual Timeline -->
+      <div style="background: var(--light-bg); padding: 30px; border-radius: 15px; margin-top: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+        <h3 style="color: var(--text-dark); font-size: 1.4rem; margin-bottom: 10px;">Our Legacy of Care</h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-year">1985</div>
+            <div class="timeline-text">Founded as the 1st Private Heart Hospital in AP.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">1990s</div>
+            <div class="timeline-text">Pioneer of non-invasive cardiology in Rajahmundry.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">Today</div>
+            <div class="timeline-text">2,500+ Verified 5-Star Reviews and thousands of lives saved.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Trust Footer Call to Action -->
+  <div style="background: var(--primary-blue); color: var(--white); padding: 50px 0; text-align: center;">
+    <div class="container">
+      <h2 style="margin-bottom: 20px;">Avoid Unnecessary Procedures. Get the Honest Truth.</h2>
+      <p style="margin-bottom: 30px; font-size: 1.1rem;">Don't compromise on your cardiac health. Experience affordable, ethical care from Dr. AV Subbarao today.</p>
+      <a href="tel:+918830000000" class="btn btn-red" style="font-size: 1.1rem; padding: 15px 30px;">Book Your Ethical Consultation</a>
+    </div>
+  </div>
+
+</body>
+</html>

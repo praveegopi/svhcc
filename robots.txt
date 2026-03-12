@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Prevent Google from indexing messy tracking URLs (Improves SEO Crawl Budget)
+Disallow: /*?*
+Disallow: /cgi-bin/
+
+# Point Google directly to your E-E-A-T optimized sitemap
+Sitemap: https://www.svheartcare.com/sitemap.xml

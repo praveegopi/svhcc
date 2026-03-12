@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Best Cardiologist Near Dowleswaram | SV Heart Care Centre</title>
+  <meta name="description" content="Looking for the best heart hospital near Dowleswaram? SV Heart Care Centre is just 15 mins away. 24/7 emergency cardiac care, ECG, and Angiography by Dr. Subbarao.">
+  <meta name="keywords" content="best cardiologist Dowleswaram, heart hospital near Dowleswaram, cardiac emergency Dowleswaram, 2D echo Dowleswaram">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org", "@type": "MedicalClinic", "name": "SV Heart Care Centre",
+    "description": "Providing advanced corporate-level cardiac care to residents of Dowleswaram and surrounding areas.",
+    "areaServed": { "@type": "City", "name": "Dowleswaram", "sameAs": "https://en.wikipedia.org/wiki/Dowleswaram" },
+    "address": { "@type": "PostalAddress", "streetAddress": "78-10-9, Syamala Nagar, Behind RTC Bus Complex", "addressLocality": "Rajahmundry", "postalCode": "533103", "addressCountry": "IN" },
+    "telephone": "+91-883-000-0000", "medicalSpecialty": "Cardiology"
+  }
+  </script>
+  <style>
+    :root{--primary:#003366;--secondary:#008080;--accent:#E63946;--light-gray:#F4F7F6;--text-main:#333333;--white:#ffffff;--radius:8px;--transition:all 0.3s ease;--shadow-lg:0 10px 25px rgba(0,0,0,0.1)} *{margin:0;padding:0;box-sizing:border-box} body{font-family:'Poppins',sans-serif;color:var(--text-main);background:var(--light-gray);line-height:1.6} h1,h2,h3{color:var(--primary);line-height:1.3} a{text-decoration:none;color:inherit} .container{max-width:1280px;margin:0 auto;padding:0 20px} .btn{display:inline-block;padding:12px 28px;font-weight:600;border-radius:var(--radius);text-align:center;cursor:pointer;transition:var(--transition)} .btn-primary{background:var(--primary);color:var(--white)} .btn-accent{background:var(--accent);color:var(--white)} .top-bar{background:var(--primary);color:var(--white);font-size:13px;padding:8px 0} .top-bar .container{display:flex;justify-content:space-between;align-items:center} header{background:var(--white);position:sticky;top:0;z-index:1000;box-shadow:0 4px 6px rgba(0,0,0,0.05)} .navbar{display:flex;justify-content:space-between;align-items:center;padding:15px 0} .logo{font-size:24px;font-weight:800;color:var(--primary)} .nav-menu{display:flex;gap:20px;font-size:15px;font-weight:500} .hero-inner{background:linear-gradient(rgba(0,51,102,0.8), rgba(0,51,102,0.8)),url('https://images.unsplash.com/photo-1538108149393-cebb47ac8013?w=1600&q=80') center/cover;padding:80px 0;color:white;text-align:center} .section-padding{padding:80px 0} .grid-2{display:grid;grid-template-columns:2fr 1fr;gap:50px} .card{background:var(--white);padding:30px;border-radius:var(--radius);box-shadow:var(--shadow-lg)} footer{background:#001f3f;color:#fff;padding:60px 0 20px} .footer-grid{display:grid;grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));gap:40px;margin-bottom:40px} @media(max-width:768px){.grid-2{grid-template-columns:1fr}.nav-menu{display:none}}
+  </style>
+</head>
+<body>
+  <div class="top-bar"><div class="container"><div>🚨 24/7 EMERGENCY: <strong>+91-883-000-0000</strong></div></div></div>
+  <header><div class="container navbar"><a href="index.html" class="logo"><span style="color:var(--accent)">❤️</span> SV Heart Care</a><nav class="nav-menu"><a href="index.html">Home</a><a href="services.html">Services</a><a href="doctor.html">Dr. Subbarao</a><a href="contact.html">Contact</a></nav><a href="tel:+918830000000" class="btn btn-accent">Emergency Call</a></div></header>
+
+  <section class="hero-inner">
+    <div class="container">
+      <h1 style="color: white; font-size: 3rem; margin-bottom: 15px;">Advanced Cardiac Care for Dowleswaram</h1>
+      <p style="font-size: 1.2rem; max-width: 700px; margin: 0 auto;">World-class cardiology services located just 15 minutes from the Dowleswaram Barrage.</p>
+    </div>
+  </section>
+
+  <section class="section-padding container">
+    <div class="grid-2">
+      <div>
+        <h2 style="margin-bottom: 20px;">Why Dowleswaram Residents Choose SV Heart Care</h2>
+        
+        <!-- UNIQUE LOCAL CONTENT BLOCK -->
+        <div style="background: #e6f2ff; padding: 20px; border-left: 5px solid var(--secondary); margin-bottom: 30px; border-radius: 0 8px 8px 0;">
+          <h3 style="font-size: 1.2rem; margin-bottom: 10px; color: var(--secondary);">Understanding Local Health Needs</h3>
+          <p>Dowleswaram's proximity to the Godavari river results in extremely high humidity levels, while local industrial work creates heavy physical demands. This combination puts immense stress on the cardiovascular system. At SV Heart Care, we frequently treat patients from Dowleswaram for heat-induced palpitations and stress-related hypertension.</p>
+        </div>
+
+        <p style="margin-bottom: 20px;">When a heart attack strikes, navigating city traffic can be fatal. SV Heart Care Centre is strategically located in Syamala Nagar, allowing patients from Dowleswaram to bypass deep city congestion and reach our 24/7 Cath Lab in under 15 minutes.</p>
+        
+        <h3 style="margin: 30px 0 15px;">Services Frequently Used by Dowleswaram Patients:</h3>
+        <ul style="list-style-type: none; margin-bottom: 30px;">
+          <li style="margin-bottom: 10px;">✅ <strong>Rapid Angiography:</strong> Immediate detection of blockages without corporate waiting times.</li>
+          <li style="margin-bottom: 10px;">✅ <strong>Advanced 2D Echo:</strong> To check heart strength, especially after viral fevers prevalent near river belts.</li>
+          <li style="margin-bottom: 10px;">✅ <strong>TMT (Treadmill Test):</strong> Crucial for industrial workers to ensure physical fitness.</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="card" style="border-top: 5px solid var(--accent);">
+          <h3 style="margin-bottom: 15px;">Distance from Dowleswaram</h3>
+          <p style="margin-bottom: 10px;"><strong>📍 Distance:</strong> ~8 Kilometers</p>
+          <p style="margin-bottom: 20px;"><strong>🚗 Travel Time:</strong> 15 Minutes</p>
+          <a href="https://maps.google.com/?q=SV+Heart+Care+Centre+Rajahmundry" target="_blank" class="btn btn-primary" style="width: 100%; margin-bottom: 15px;">Get Fast Directions</a>
+          <a href="https://wa.me/918830000000" class="btn btn-accent" style="width: 100%;">Book Checkup via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer><div class="container"><div class="footer-grid"><div><h3 style="margin-bottom: 15px; color: var(--accent);">SV Heart Care Centre</h3><p>Corporate-level cardiac care for Rajahmundry & Dowleswaram.</p></div><div><h3 style="margin-bottom: 15px;">Contact</h3><p>Emergency: +91-883-000-0000</p></div></div></div></footer>
+</body>
+</html>

@@ -1,0 +1,23 @@
+Here is how I enter the cell in detail
+1. Initial interaction between gp120 and CD4. 
+2.Conformational change in gp120 allows for secondary interaction with CCR5. 
+3.The distal tips of gp41 are inserted in to the cellular membrane. 
+4. gp41 protein undergoes significant conformational change; folding in half and forming coiled-coils. This process pulls my old skin and my host  cellular membrane together, fusing them.
+Then I  make a grand entrance into the inside of the cell! CD4 or Macrophage as the case maybe.
+After I am bound to the target cell, all my various enzymes, including reverse transcriptase, integrase, ribonuclease, and protease, are injected into my host cell. Then I am transported through a system of microtubules which form a scaffold for my grand journey from the cell membrane into the core of the cell………the nucleus, my target for integrating into the genome of the cell.
+Once we enter the human body, we get a hearty welcome from Dendritic cells. In fact they are first hosts to play host to us. I can infect a dendritic cell  by  using mannose-specific C-type lectin receptors such as DC-SIGN. 
+Shortly after I enter the cell, my enzyme Reverse Transcriptase liberates the single-stranded (+)RNA genome from the attached viral proteins and copies it into a complementary DNA (cDNA) molecule.
+The process of reverse transcription is extremely haphazard……….and deliberately so. This makes me mutate into strains which are drug resistant or allow me to evade the body's immune system. 
+My enzyme RT also has another property. It can degrade my own viral RNA during the synthesis of cDNA. It also has this DNA-dependent DNA polymerase activity that creates a sense DNA from the antisense cDNA. So I now have two strands of DNA and this double stranded DNA is now transported to the nucleus to be integrated into the host genome.
+ The process of  integration of the my DNA into the host cell's genome is carried out by another of my enzymes called Integrase!
+Once I get integrated into the host DNA, I lie low for some time……and enter the latent stage. I happily go to sleep but ready to get up and strike at the nearest opportunity.
+When a T cell gets activated to answer some immune call, the cell secretes a factor called NF kappa B. This wakes me up and makes me replicate myself and an opportunity to burst out of the cell and infect other cells. In the process, the poor CD4 cell dies…How am I to blame I am only trying to replicate just like all living things all over the Earth.
+During my replication, the integrated DNA part of me is transcribed into mRNA, which is then spliced into smaller pieces. These small pieces are exported from the nucleus into the cytoplasm, where they are translated into the regulatory proteins Tat (which encourages new virus production) and Rev. As the newly produced Rev protein accumulates in the nucleus, it binds to viral mRNAs and allows unspliced RNAs to leave the nucleus, where they are otherwise retained until spliced.
+At this stage, the structural proteins Gag and Env are produced from the full-length mRNA. The full-length RNA is actually my own  genome; My RNA  binds to the Gag protein and soon fully loaded particles of my offspring are ready to burst out of the CD4 cell.
+Recombination
+As I already told you, there are two copies of RNA inside me. Recombination can occur between the two genomes during several stages.  Recombination occurs as my ssRNA is  reverse transcribed to form DNA. The newly formed, nascent DNA can switch multiple times between the two copies of the my original RNA. This form of recombination is known as copy-choice. Recombination events may occur throughout my genome. From 2 to 20 events per genome may occur at each replication cycle, and these events can rapidly shuffle the genetic information that is transmitted from me to my progeny. 
+You may wonder why this happens. 
+Firstly this helps me become resistant to poisons used by humans in the form of anti retroviral drugs.
+Secondly, recombination helps me overcome the immune defenses of the host. 
+Lastly, this is how we ensure a more stable genome for use by our children, their children’s children and so on..
+By a process called “Strand switching”, a single complete DNA can be formed from two damaged s RNA. So this is also a repair process. This is how I adapt to hostile environment inside the cell which may damage my RNA by chemicals like Reactive oxygen free radicals.

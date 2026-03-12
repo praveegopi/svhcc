@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  
+  <!-- 2026 SEO Meta Tags -->
+  <title>Cardiac Treatments & Services | SV Heart Care Centre Rajahmundry</title>
+  <meta name="description" content="Corporate quality, transparent costs. SV Heart Care offers affordable Angioplasty, Angiography, Pacemakers, and 2D Echo in East Godavari. 24/7 Cath Lab.">
+  <meta name="keywords" content="Affordable Angioplasty East Godavari, Angiography cost in Rajahmundry, Pacemaker surgery, 2D Echo near RTC complex, SV Heart Care services">
+  
+  <!-- Core Web Vitals Optimization -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  
+  <!-- 2026 Advanced Procedure Schema (CRUCIAL FOR GOOGLE RICH RESULTS) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MedicalProcedure",
+        "name": "Coronary Angiography",
+        "procedureType": "DiagnosticProcedure",
+        "bodyLocation": "Heart",
+        "description": "A diagnostic procedure using contrast dye and x-rays to see how blood flows through the arteries in your heart, identifying blockages.",
+        "provider": {
+          "@type": "MedicalClinic",
+          "name": "SV Heart Care Centre",
+          "url": "https://www.svheartcare.com"
+        }
+      },
+      {
+        "@type": "MedicalProcedure",
+        "name": "Coronary Angioplasty & Stenting",
+        "procedureType": "SurgicalProcedure",
+        "bodyLocation": "Heart",
+        "description": "A minimally invasive procedure to open clogged heart arteries using a balloon and a tiny wire mesh tube (stent) to restore blood flow.",
+        "provider": {
+          "@type": "MedicalClinic",
+          "name": "SV Heart Care Centre"
+        }
+      },
+      {
+        "@type": "MedicalProcedure",
+        "name": "Pacemaker Implantation",
+        "procedureType": "SurgicalProcedure",
+        "bodyLocation": "Heart",
+        "description": "Surgical implantation of a small device in the chest to help control the heartbeat, preventing the heart from beating too slowly.",
+        "provider": {
+          "@type": "MedicalClinic",
+          "name": "SV Heart Care Centre"
+        }
+      },
+      {
+        "@type": "MedicalProcedure",
+        "name": "2D Echocardiography (2D Echo)",
+        "procedureType": "DiagnosticProcedure",
+        "bodyLocation": "Heart",
+        "description": "A non-invasive ultrasound test used to take pictures of the heart, evaluating its pumping action and valve function.",
+        "provider": {
+          "@type": "MedicalClinic",
+          "name": "SV Heart Care Centre"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* Global Styles */
+    :root { --primary-blue: #004B87; --accent-red: #E63946; --light-bg: #F8F9FA; --text-dark: #1D3557; --white: #FFFFFF; --transition: all 0.3s ease; }
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+    body { color: var(--text-dark); line-height: 1.6; background-color: var(--white); scroll-behavior: smooth; }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    .btn { padding: 12px 24px; border-radius: 6px; font-weight: 600; display: inline-block; transition: var(--transition); cursor: pointer; border: none; text-align: center; }
+    .btn-red { background: var(--accent-red); color: var(--white); }
+    .btn-red:hover { background: #C1121F; transform: translateY(-2px); }
+    .btn-outline { border: 2px solid var(--primary-blue); color: var(--primary-blue); }
+    .btn-outline:hover { background: var(--primary-blue); color: var(--white); }
+    
+    /* Header */
+    header { position: sticky; top: 0; background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.1); z-index: 1000; }
+    .top-bar { background: var(--accent-red); color: var(--white); text-align: center; padding: 8px; font-size: 14px; font-weight: 600; }
+    .nav-wrapper { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; position: relative; }
+    .logo { font-size: 24px; font-weight: 800; color: var(--primary-blue); display: flex; align-items: center; gap: 10px; }
+    .nav-links { display: flex; gap: 20px; align-items: center; }
+    .nav-links a { font-weight: 600; transition: var(--transition); }
+    .nav-links a:hover { color: var(--accent-red); }
+    .mobile-menu-btn { display: none; font-size: 28px; cursor: pointer; color: var(--primary-blue); background: none; border: none; }
+
+    /* Page Header */
+    .page-header { background: linear-gradient(rgba(0, 75, 135, 0.9), rgba(0, 75, 135, 0.8)), url('https://placehold.co/1920x600/e2e8f0/004B87?text=State-of-the-Art+Cath+Lab') center/cover; color: var(--white); padding: 80px 0; text-align: center; }
+    .page-header h1 { font-size: 3rem; margin-bottom: 15px; }
+    .page-header p { font-size: 1.2rem; max-width: 700px; margin: 0 auto; }
+
+    /* Price Competitor Banner */
+    .price-banner { background: var(--accent-red); color: var(--white); padding: 20px 0; text-align: center; font-size: 1.2rem; font-weight: 600; box-shadow: 0 5px 15px rgba(230, 57, 70, 0.3); }
+
+    /* Services Layout */
+    .service-section { padding: 80px 0; border-bottom: 1px solid #eee; }
+    .service-section:nth-child(even) { background: var(--light-bg); }
+    .service-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+    .service-grid.reverse { direction: rtl; }
+    .service-grid.reverse > * { direction: ltr; }
+    .service-img { width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+    
+    .service-content h2 { font-size: 2.2rem; color: var(--primary-blue); margin-bottom: 15px; }
+    .service-content p { font-size: 1.1rem; margin-bottom: 20px; color: #444; }
+    .service-features { margin-bottom: 25px; list-style: none; }
+    .service-features li { margin-bottom: 10px; font-weight: 600; display: flex; align-items: center; gap: 10px; }
+    .service-features li::before { content: '✓'; color: var(--accent-red); font-weight: bold; }
+
+    /* Footer */
+    footer { background: var(--text-dark); color: var(--white); padding: 60px 0 20px; }
+    .footer-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-bottom: 40px; }
+    .footer-links li { margin-bottom: 10px; list-style: none; }
+    .disclaimer { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; font-size: 12px; text-align: center; color: #aaa; }
+
+    /* Mobile Responsive */
+    @media(max-width: 768px) {
+      .mobile-menu-btn { display: block; }
+      .nav-links { display: none; flex-direction: column; width: 100%; position: absolute; top: 100%; left: 0; background: var(--white); padding: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); border-top: 1px solid #eee; }
+      .nav-links.active { display: flex; }
+      .service-grid, .service-grid.reverse { grid-template-columns: 1fr; direction: ltr; }
+      .page-header h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 24/7 Emergency Bar -->
+  <div class="top-bar">
+    🚨 24/7 CARDIAC EMERGENCY: <a href="tel:+918830000000" style="text-decoration: underline;">+91-883-000-0000</a> | Cath Lab Open
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">
+        <span style="color: var(--accent-red);">❤️ SV</span> Heart Care
+      </a>
+      <button class="mobile-menu-btn">☰</button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html" style="color: var(--accent-red);">Treatments</a>
+        <a href="doctor.html">Dr. Subbarao</a>
+        <a href="contact.html">Contact</a>
+        <a href="tel:+918830000000" class="btn btn-outline" style="padding: 8px 16px;">📞 Call Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Advanced Cardiac Treatments</h1>
+        <p>State-of-the-art medical technology combined with the ethical, personal care of Dr. Ankala Subbarao.</p>
+      </div>
+    </section>
+
+    <!-- Phase 4: Competitor Domination (The "Price" Angle) -->
+    <div class="price-banner">
+      <div class="container">
+        💎 Corporate Quality Care, Transparent Costs. Providing the most affordable cardiac procedures in East Godavari.
+      </div>
+    </div>
+
+    <!-- Service 1: Angiography -->
+    <section id="angiography" class="service-section">
+      <div class="container service-grid">
+        <div class="service-content">
+          <h2>Coronary Angiography</h2>
+          <h4 style="color: var(--accent-red); margin-bottom: 15px;">Gold Standard Diagnostic Procedure</h4>
+          <p>Using our advanced flat-panel Cath Lab, Dr. Subbarao performs highly precise angiograms to visualize blood flow and accurately detect blockages in your heart's arteries.</p>
+          <ul class="service-features">
+            <li>Same-day diagnostic results</li>
+            <li>Minimally invasive (often through the wrist/radial artery)</li>
+            <li>Crystal clear imaging for highly accurate diagnoses</li>
+            <li>Ethical evaluation: We only suggest stenting if blockages are critical</li>
+          </ul>
+          <a href="contact.html" class="btn btn-red">Inquire About Cost</a>
+        </div>
+        <div>
+          <!-- Using AVIF with WebP Fallback -->
+          <picture>
+            <source srcset="images/angiography.avif" type="image/avif">
+            <source srcset="images/angiography.webp" type="image/webp">
+            <img src="https://placehold.co/600x400/004B87/ffffff?text=Cath+Lab+Angiography" alt="Coronary Angiography Procedure in Rajahmundry" class="service-img" loading="lazy">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service 2: Angioplasty (Reversed Layout) -->
+    <section id="angioplasty" class="service-section">
+      <div class="container service-grid reverse">
+        <div class="service-content">
+          <h2>Angioplasty & Stenting (PTCA)</h2>
+          <h4 style="color: var(--accent-red); margin-bottom: 15px;">Emergency & Elective Blockage Clearing</h4>
+          <p>When a heart attack occurs, time is muscle. Our 24/7 team is ready to perform life-saving primary angioplasty. We are proud to offer the most reliable and <strong>affordable angioplasty in East Godavari</strong>, utilizing FDA-approved medicated stents.</p>
+          <ul class="service-features">
+            <li>24/7 Emergency response behind RTC Complex</li>
+            <li>Premium FDA-approved Drug-Eluting Stents (DES)</li>
+            <li>Fraction of the cost compared to corporate hospital chains</li>
+            <li>Faster recovery times with radial (wrist) approach</li>
+          </ul>
+          <a href="contact.html" class="btn btn-red">Book Consultation</a>
+        </div>
+        <div>
+          <picture>
+            <source srcset="images/angioplasty.avif" type="image/avif">
+            <source srcset="images/angioplasty.webp" type="image/webp">
+            <img src="https://placehold.co/600x400/E63946/ffffff?text=Angioplasty+Stenting" alt="Affordable Angioplasty in East Godavari" class="service-img" loading="lazy">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service 3: Pacemaker -->
+    <section id="pacemaker" class="service-section">
+      <div class="container service-grid">
+        <div class="service-content">
+          <h2>Pacemaker Implantation</h2>
+          <h4 style="color: var(--accent-red); margin-bottom: 15px;">Regulating Heart Rhythms Safely</h4>
+          <p>For patients suffering from severe bradycardia (slow heart rate) or heart blocks, we offer expert surgical implantation of single and double-chamber pacemakers from world-leading brands.</p>
+          <ul class="service-features">
+            <li>Expert implantation by Dr. Ankala Subbarao</li>
+            <li>Post-surgery device programming and monitoring</li>
+            <li>Strict sterile environment to prevent infection</li>
+            <li>Long-term follow-up and battery checkups</li>
+          </ul>
+          <a href="contact.html" class="btn btn-red">Inquire About Cost</a>
+        </div>
+        <div>
+          <picture>
+            <source srcset="images/pacemaker.avif" type="image/avif">
+            <source srcset="images/pacemaker.webp" type="image/webp">
+            <img src="https://placehold.co/600x400/004B87/ffffff?text=Pacemaker+Implantation" alt="Pacemaker Implantation Surgery Rajahmundry" class="service-img" loading="lazy">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service 4: Non-Invasive (Diagnostics) -->
+    <section id="diagnostics" class="service-section">
+      <div class="container service-grid reverse">
+        <div class="service-content">
+          <h2>Non-Invasive Diagnostics</h2>
+          <h4 style="color: var(--accent-red); margin-bottom: 15px;">2D Echo, TMT, and Computerised ECG</h4>
+          <p>Accurate treatment begins with accurate diagnostics. We provide a full suite of non-invasive cardiac testing on-site to evaluate heart function, valve health, and exercise capacity.</p>
+          <ul class="service-features">
+            <li><strong>2D Echocardiography:</strong> Advanced ultrasound imaging of the heart.</li>
+            <li><strong>Treadmill Test (TMT):</strong> Stress testing to evaluate blood flow during exercise.</li>
+            <li><strong>Computerised ECG:</strong> Instant electrical activity monitoring.</li>
+            <li><strong>Holter Monitoring:</strong> 24-hour continuous heart rhythm tracking.</li>
+          </ul>
+          <a href="contact.html" class="btn btn-red">Book a Checkup</a>
+        </div>
+        <div>
+          <picture>
+            <source srcset="images/diagnostics.avif" type="image/avif">
+            <source srcset="images/diagnostics.webp" type="image/webp">
+            <img src="https://placehold.co/600x400/E63946/ffffff?text=2D+Echo+Machine" alt="2D Echo and TMT tests in Rajahmundry" class="service-img" loading="lazy">
+          </picture>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 style="margin-bottom: 20px; color: var(--accent-red);">SV Heart Care Centre</h3>
+          <p style="margin-bottom: 20px;">Rajahmundry's trusted destination for comprehensive, affordable, and 24/7 ethical cardiac care.</p>
+          <p><strong>Emergency:</strong> +91-883-000-0000</p>
+        </div>
+        <div>
+          <h3 style="margin-bottom: 20px;">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="doctor.html">Dr. Ankala Subbarao</a></li>
+            <li><a href="contact.html">Contact & Directions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="margin-bottom: 20px;">Hospital Location</h3>
+          <p style="margin-bottom: 15px; line-height: 1.8;">
+            78-10-9, Syamala Nagar,<br>
+            A.V Subbarao Hospital Road,<br>
+            <strong>Behind RTC Bus Complex,</strong><br>
+            Rajahmundry - 533103
+          </p>
+          <a href="https://maps.google.com/?q=SV+Heart+Care+Centre+Rajahmundry" target="_blank" class="btn btn-outline" style="border-color: white; color: white;">📍 Get Directions</a>
+        </div>
+      </div>
+      <div class="disclaimer">
+        <p>© 2026 SV Heart Care Centre, Rajahmundry. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script defer>
+    document.addEventListener('DOMContentLoaded', () => {
+      const mobileBtn = document.querySelector('.mobile-menu-btn');
+      const navLinks = document.querySelector('.nav-links');
+      if (mobileBtn && navLinks) {
+        mobileBtn.addEventListener('click', () => {
+          navLinks.classList.toggle('active');
+          mobileBtn.textContent = navLinks.classList.contains('active') ? '✖' : '☰';
+        });
+      }
+    });
+  </script>
+</body>
+</html>

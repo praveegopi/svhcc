@@ -1,0 +1,2323 @@
+================================================================================
+SV HEART CARE WEBSITE - COMPLETE SEO & STRUCTURE AUDIT REPORT
+Generated: 2026-03-12 09:32:14
+================================================================================
+
+🏆 BEST PERFORMING PAGE:
+----------------------------------------
+File: apollostyleindex.html
+SEO Score: 75/100
+Title: Best Heart Hospital in Rajahmundry | SV Heart Care Centre
+Word Count: 1,515
+Internal Links: 25
+
+📊 PAGE RANKINGS (by SEO Score):
+----------------------------------------
+ 1. ⚠️ apollostyleindex.html                    | Score:  75/100 | Best Heart Hospital in Rajahmundry | SV Heart Care
+ 2. ⚠️ best-cardiologist-mandapeta.html         | Score:  75/100 | Best Cardiologist near Mandapeta | SV Heart Care C
+ 3. ⚠️ doctor.html                              | Score:  75/100 | Dr. Ankala Subbarao | Best Cardiologist in Rajahmu
+ 4. ⚠️ emergency2.html                          | Score:  75/100 | 🚨 24/7 Heart Attack Emergency Hospital Near Me | R
+ 5. ⚠️ emergency3.html                          | Score:  75/100 | 🚨 24/7 Heart Attack Emergency Hospital Near Me | R
+ 6. ⚠️ 2d-echo-cost-rajahmundry.html            | Score:  69/100 | 2D Echo Cost in Rajahmundry | Best Heart Scan Cent
+ 7. ⚠️ about-sv-heart-care-rajahmundry.html     | Score:  69/100 | About SV Heart Care Hospital | Dr. AV Subbarao's L
+ 8. ⚠️ aboutus.html                             | Score:  69/100 | About SV Heart Care Hospital | Dr. AV Subbarao's L
+ 9. ⚠️ best-cardiologist-dowleswaram.html       | Score:  69/100 | Best Heart Specialist near Dowleswaram | SV Heart 
+10. ⚠️ best-cardiologist-kadiyam.html           | Score:  69/100 | Top Cardiologist Near Kadiyam | SV Heart Care Cent
+11. ⚠️ contact3.html                            | Score:  69/100 | Contact SV Heart Care Centre | Hospital Near RTC C
+12. ⚠️ doctor3.html.html                        | Score:  69/100 | Dr. Ankala Subbarao | Best Cardiologist in Rajahmu
+13. ⚠️ index.html                               | Score:  69/100 | Best Heart Hospital in Rajahmundry | SV Heart Care
+14. ⚠️ services3.html.html                      | Score:  69/100 | Cardiac Treatments & Services | SV Heart Care Cent
+15. ⚠️ why-syamala-nagar-hub-heart-care-rajahmundry.html | Score:  69/100 | Heart Care Near Me: Why Syamala Nagar is the Hub f
+16. ⚠️ about.html                               | Score:  62/100 | About SV Heart Care Centre | Top Cardiac Hospital 
+17. ⚠️ ABOUT3.html                              | Score:  62/100 | About SV Heart Care Centre | Best Cardiac Infrastr
+18. ⚠️ angiogram.html                           | Score:  62/100 | Expert Angiogram Test in Rajahmundry | Dr. AV Subb
+19. ⚠️ best-cardiologist-aryapuram.html         | Score:  62/100 | Heart Specialist near Aryapuram, Rajahmundry | SV 
+20. ⚠️ best-cardiologist-kovvur.html            | Score:  62/100 | Best Cardiologist near Kovvur | Emergency Heart Ho
+21. ⚠️ best-cardiologist-ravulapalem2.html      | Score:  62/100 | Heart Hospital near Ravulapalem | Best Cardiologis
+22. ⚠️ blog.html                                | Score:  62/100 | Heart Health Blog & Updates | SV Heart Care Centre
+23. ⚠️ doctor - Copy.html                       | Score:  62/100 | Dr. Ankala V. Subbarao | Best Cardiologist in Raja
+24. ⚠️ emergency-protocol.html                  | Score:  62/100 | Heart Attack Emergency Protocol | SV Heart Care Ra
+25. ⚠️ index2.html                              | Score:  62/100 | Best Heart Hospital in Rajahmundry | SV Heart Care
+26. ⚠️ index3.html                              | Score:  62/100 | Best Heart Hospital in Rajahmundry | SV Heart Care
+27. ⚠️ indexn.html                              | Score:  62/100 | Best Heart Hospital in Rajahmundry | SV Heart Care
+28. ⚠️ ravulapalem.html                         | Score:  62/100 | Heart Hospital near Ravulapalem | Best Cardiologis
+29. ⚠️ services.html                            | Score:  62/100 | Cardiac Services & Treatments in Rajahmundry | Ang
+30. ⚠️ shortness-of-breath-fatigue.html         | Score:  62/100 | Shortness of Breath & Fatigue Treatment Rajahmundr
+31. ❌ 2d-echo.html                             | Score:  56/100 | Advanced 2D Echo with Color Doppler in Rajahmundry
+32. ❌ angiogram-second-opinion.html            | Score:  56/100 | Angiogram Second Opinion Rajahmundry | Ethical Hea
+33. ❌ best-cardiologist-danavaipeta.html       | Score:  56/100 | Best Cardiologist Near Danavaipeta, Rajahmundry | 
+34. ❌ best-cardiologist-ravulapalem.html       | Score:  56/100 | Best Cardiologist Near Danavaipeta, Rajahmundry | 
+35. ❌ chest-pain-heart-attack-treatment.html   | Score:  56/100 | Chest Pain Treatment Rajahmundry | Emergency Heart
+36. ❌ contact.html                             | Score:  56/100 | Contact SV Heart Care | Heart Hospital Near RTC Co
+37. ❌ ecg-holter-monitoring.html               | Score:  56/100 | ECG Center in Rajahmundry | Heart Palpitations & H
+38. ❌ tmt-treadmill-test-price.html            | Score:  56/100 | TMT Test Price Rajahmundry | Heart Blockage Test -
+39. ❌ treadmill-test.html                      | Score:  56/100 | Computerised TMT (Treadmill Test) in Rajahmundry
+40. ❌ chest-pain-evaluation.html               | Score:  50/100 | Chest Pain Evaluation in Rajahmundry | Is it Gas o
+41. ❌ ecg-test.html                            | Score:  50/100 | Emergency ECG & Cardiac Screening in Rajahmundry
+42. ❌ emergency.html                           | Score:  44/100 | 24/7 Cardiac Emergency | Heart Attack Hospital Nea
+43. ❌ paste this inside every footer of all pages.html | Score:  44/100 | Patient Privacy Policy | DPDP Compliant | SV Heart
+
+🔍 DETAILED ANALYSIS BY PAGE:
+================================================================================
+
+────────────────────────────────────────────────────────────
+📄 apollostyleindex.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 75/100
+   File Size: 21,942 bytes
+   Word Count: 1,515
+   Content/Code Ratio: 55.55%
+
+   📝 TITLE:
+      Best Heart Hospital in Rajahmundry | SV Heart Care Centre
+      ✅ Good length (57 chars)
+
+   📝 META DESCRIPTION:
+      Experience world-class cardiac care at SV Heart Care Centre, Rajahmundry. Led by Dr. Ankala Subbarao...
+      ✅ Good length (161 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Advanced Healing.Compassionate Care.
+      H2 tags: 3 | H3 tags: 7
+
+   🖼️  IMAGES:
+      Total: 1 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - Hospital
+
+   🔗 LINKS:
+      Internal: 25 | External: 2 | Tel: 2
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ✅ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - Buttons may lack aria-labels
+
+   🔴 BROKEN LINKS:
+      - diagnostics.html
+      - book-appointment.html
+      - book-appointment.html
+      - book-appointment.html
+      - diagnostics.html
+      - heart-attack.html
+      - book-appointment.html
+      - heart-attack.html
+
+────────────────────────────────────────────────────────────
+📄 best-cardiologist-mandapeta.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 75/100
+   File Size: 11,487 bytes
+   Word Count: 465
+   Content/Code Ratio: 59.69%
+
+   📝 TITLE:
+      Best Cardiologist near Mandapeta | SV Heart Care Centre
+      ✅ Good length (55 chars)
+
+   📝 META DESCRIPTION:
+      Looking for a top heart specialist near Mandapeta? Dr. AV Subbarao offers ethical, affordable 2D Ech...
+      ✅ Good length (157 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Advanced Heart Care forMandapeta Residents
+      H2 tags: 2 | H3 tags: 2
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - MedicalClinic
+
+   🔗 LINKS:
+      Internal: 6 | External: 3 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 doctor.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 75/100
+   File Size: 8,262 bytes
+   Word Count: 590
+   Content/Code Ratio: 54.99%
+
+   📝 TITLE:
+      Dr. Ankala Subbarao | Best Cardiologist in Rajahmundry
+      ✅ Good length (54 chars)
+
+   📝 META DESCRIPTION:
+      Book an appointment directly with Dr. Ankala Subbarao, Chief Cardiologist at SV Heart Care Centre. E...
+      ✅ Good length (154 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Dr. Ankala Subbarao
+      H2 tags: 0 | H3 tags: 2
+
+   🖼️  IMAGES:
+      Total: 1 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - Physician
+
+   🔗 LINKS:
+      Internal: 1 | External: 0 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 emergency2.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 75/100
+   File Size: 6,527 bytes
+   Word Count: 495
+   Content/Code Ratio: 63.06%
+
+   📝 TITLE:
+      🚨 24/7 Heart Attack Emergency Hospital Near Me | Rajahmundry
+      ✅ Good length (60 chars)
+
+   📝 META DESCRIPTION:
+      Suspecting a heart attack? SV Heart Care Centre is open 24/7. Immediate Cath Lab access located behi...
+      ✅ Good length (155 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Suspecting a Heart Attack?
+      H2 tags: 1 | H3 tags: 1
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - Hospital
+
+   🔗 LINKS:
+      Internal: 1 | External: 1 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 emergency3.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 75/100
+   File Size: 6,527 bytes
+   Word Count: 495
+   Content/Code Ratio: 63.06%
+
+   📝 TITLE:
+      🚨 24/7 Heart Attack Emergency Hospital Near Me | Rajahmundry
+      ✅ Good length (60 chars)
+
+   📝 META DESCRIPTION:
+      Suspecting a heart attack? SV Heart Care Centre is open 24/7. Immediate Cath Lab access located behi...
+      ✅ Good length (155 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Suspecting a Heart Attack?
+      H2 tags: 1 | H3 tags: 1
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - Hospital
+
+   🔗 LINKS:
+      Internal: 1 | External: 1 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 2d-echo-cost-rajahmundry.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 69/100
+   File Size: 8,882 bytes
+   Word Count: 368
+   Content/Code Ratio: 67.96%
+
+   📝 TITLE:
+      2D Echo Cost in Rajahmundry | Best Heart Scan Center - Dr. AV Subbarao
+      ✅ Good length (70 chars)
+
+   📝 META DESCRIPTION:
+      Get an accurate 2D Echo with Color Doppler at SV Heart Care. High-resolution heart imaging interpret...
+      ✅ Good length (155 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         2D Echo Cost in Rajahmundry
+      H2 tags: 1 | H3 tags: 3
+
+   🖼️  IMAGES:
+      Total: 1 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - MedicalProcedure
+
+   🔗 LINKS:
+      Internal: 6 | External: 2 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 about-sv-heart-care-rajahmundry.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 69/100
+   File Size: 19,953 bytes
+   Word Count: 1,398
+   Content/Code Ratio: 53.07%
+
+   📝 TITLE:
+      About SV Heart Care Hospital | Dr. AV Subbarao's Legacy in Rajahmundry
+      ✅ Good length (70 chars)
+
+   📝 META DESCRIPTION:
+      Founded in 1985, SV Heart Care is Rajahmundry’s first private heart hospital. Discover our 40-year m...
+      ✅ Good length (155 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Built on Trust, Not Targets: The Story of SV Heart Care.
+      H2 tags: 4 | H3 tags: 12
+
+   🖼️  IMAGES:
+      Total: 5 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - ['AboutPage', 'LocalBusiness', 'MedicalOrganization', 'Hospital']
+
+   🔗 LINKS:
+      Internal: 10 | External: 2 | Tel: 2
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - Buttons may lack aria-labels
+
+   🔴 BROKEN LINKS:
+      - second-opinion.html
+      - second-opinion.html
+
+────────────────────────────────────────────────────────────
+📄 aboutus.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 69/100
+   File Size: 12,204 bytes
+   Word Count: 1,000
+   Content/Code Ratio: 59.23%
+
+   📝 TITLE:
+      About SV Heart Care Hospital | Dr. AV Subbarao's Legacy in Rajahmundry
+      ✅ Good length (70 chars)
+
+   📝 META DESCRIPTION:
+      Founded in 1985, SV Heart Care is Rajahmundry’s first private heart hospital. Discover our 40-year m...
+      ✅ Good length (155 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Built on Trust, Not Targets: The Story of SV Heart Care.
+      H2 tags: 5 | H3 tags: 1
+
+   🖼️  IMAGES:
+      Total: 1 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - ['AboutPage', 'LocalBusiness', 'MedicalOrganization', 'Hospital']
+
+   🔗 LINKS:
+      Internal: 6 | External: 1 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+   🔴 BROKEN LINKS:
+      - heart-surgery-second-opinion-rajahmundry.html
+
+────────────────────────────────────────────────────────────
+📄 best-cardiologist-dowleswaram.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 69/100
+   File Size: 10,856 bytes
+   Word Count: 418
+   Content/Code Ratio: 60.56%
+
+   📝 TITLE:
+      Best Heart Specialist near Dowleswaram | SV Heart Care
+      ✅ Good length (54 chars)
+
+   📝 META DESCRIPTION:
+      Just minutes away from Dowleswaram, SV Heart Care offers 24/7 emergency cardiology, instant ECGs, an...
+      ✅ Good length (163 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Expert Heart Care Just MinutesFrom Dowleswaram
+      H2 tags: 2 | H3 tags: 1
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - MedicalClinic
+
+   🔗 LINKS:
+      Internal: 6 | External: 3 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 best-cardiologist-kadiyam.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 69/100
+   File Size: 7,279 bytes
+   Word Count: 335
+   Content/Code Ratio: 56.12%
+
+   📝 TITLE:
+      Top Cardiologist Near Kadiyam | SV Heart Care Centre
+      ✅ Good length (52 chars)
+
+   📝 META DESCRIPTION:
+      Expert heart specialist for Kadiyam residents. Dr. Ankala Subbarao provides corporate-quality ECG, 2...
+      ✅ Good length (166 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Trusted Heart Specialist for Kadiyam
+      H2 tags: 1 | H3 tags: 5
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - MedicalClinic
+
+   🔗 LINKS:
+      Internal: 5 | External: 2 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 contact3.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 69/100
+   File Size: 15,549 bytes
+   Word Count: 1,019
+   Content/Code Ratio: 51.42%
+
+   📝 TITLE:
+      Contact SV Heart Care Centre | Hospital Near RTC Complex, Rajahmundry
+      ✅ Good length (69 chars)
+
+   📝 META DESCRIPTION:
+      Book an appointment with Dr. Ankala Subbarao. SV Heart Care Centre is conveniently located behind th...
+      ✅ Good length (157 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Get in Touch
+      H2 tags: 1 | H3 tags: 4
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - ContactPage
+
+   🔗 LINKS:
+      Internal: 10 | External: 0 | Tel: 4
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 doctor3.html.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 69/100
+   File Size: 13,356 bytes
+   Word Count: 870
+   Content/Code Ratio: 52.7%
+
+   📝 TITLE:
+      Dr. Ankala Subbarao | Best Cardiologist in Rajahmundry
+      ✅ Good length (54 chars)
+
+   📝 META DESCRIPTION:
+      Meet Dr. Ankala Subbarao, Chief Cardiologist at SV Heart Care with 25+ years of experience. Known fo...
+      ⚠️  Description too long (172 chars) - may be truncated
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Dr. Ankala Subbarao
+      H2 tags: 3 | H3 tags: 5
+
+   🖼️  IMAGES:
+      Total: 1 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - ProfilePage
+
+   🔗 LINKS:
+      Internal: 10 | External: 1 | Tel: 3
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+   🔴 BROKEN LINKS:
+      - appointment.html
+
+────────────────────────────────────────────────────────────
+📄 index.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 69/100
+   File Size: 20,869 bytes
+   Word Count: 1,447
+   Content/Code Ratio: 54.94%
+
+   📝 TITLE:
+      Best Heart Hospital in Rajahmundry | SV Heart Care Centre | 24/7 Emergency
+      ⚠️  Title too long (74 chars) - may be truncated in SERP
+
+   📝 META DESCRIPTION:
+      Rated 4.9/5. SV Heart Care Centre is the best cardiac hospital in Rajahmundry, located behind RTC Co...
+      ✅ Good length (158 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Rajahmundry's Most TrustedHeart Hospital
+      H2 tags: 4 | H3 tags: 12
+
+   🖼️  IMAGES:
+      Total: 1 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - Unknown
+
+   🔗 LINKS:
+      Internal: 29 | External: 3 | Tel: 2
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+
+   🔴 BROKEN LINKS:
+      - privacy-policy.html
+      - terms.html
+      - sitemap.txt
+
+────────────────────────────────────────────────────────────
+📄 services3.html.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 69/100
+   File Size: 16,443 bytes
+   Word Count: 1,097
+   Content/Code Ratio: 53.23%
+
+   📝 TITLE:
+      Cardiac Treatments & Services | SV Heart Care Centre Rajahmundry
+      ✅ Good length (64 chars)
+
+   📝 META DESCRIPTION:
+      Corporate quality, transparent costs. SV Heart Care offers affordable Angioplasty, Angiography, Pace...
+      ✅ Good length (152 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Advanced Cardiac Treatments
+      H2 tags: 4 | H3 tags: 3
+
+   🖼️  IMAGES:
+      Total: 4 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - Unknown
+
+   🔗 LINKS:
+      Internal: 13 | External: 1 | Tel: 2
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 why-syamala-nagar-hub-heart-care-rajahmundry.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 69/100
+   File Size: 7,635 bytes
+   Word Count: 504
+   Content/Code Ratio: 62.59%
+
+   📝 TITLE:
+      Heart Care Near Me: Why Syamala Nagar is the Hub for Cardiac Health in Rajahmundry
+      ⚠️  Title too long (82 chars) - may be truncated in SERP
+
+   📝 META DESCRIPTION:
+      Looking for the best cardiologist in Rajahmundry? SV Heart Care Centre in Syamala Nagar offers exper...
+      ✅ Good length (154 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Heart Care Near Me: Why Syamala Nagar is the Hub for Cardiac Health in Rajahmund...
+      H2 tags: 4 | H3 tags: 2
+
+   🖼️  IMAGES:
+      Total: 1 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - BlogPosting
+
+   🔗 LINKS:
+      Internal: 3 | External: 1 | Tel: 2
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 about.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 62/100
+   File Size: 12,669 bytes
+   Word Count: 845
+   Content/Code Ratio: 50.64%
+
+   📝 TITLE:
+      About SV Heart Care Centre | Top Cardiac Hospital in Rajahmundry
+      ✅ Good length (64 chars)
+
+   📝 META DESCRIPTION:
+      Learn about SV Heart Care Centre
+      ⚠️  Description too short (32 chars) - aim for 150-160
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Healing Hearts with Excellence
+      H2 tags: 3 | H3 tags: 7
+
+   🖼️  IMAGES:
+      Total: 5 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - AboutPage
+
+   🔗 LINKS:
+      Internal: 7 | External: 0 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 ABOUT3.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 62/100
+   File Size: 14,163 bytes
+   Word Count: 1,024
+   Content/Code Ratio: 57.08%
+
+   📝 TITLE:
+      About SV Heart Care Centre | Best Cardiac Infrastructure in Rajahmundry
+      ⚠️  Title too long (71 chars) - may be truncated in SERP
+
+   📝 META DESCRIPTION:
+      Discover SV Heart Care Centre
+      ⚠️  Description too short (29 chars) - aim for 150-160
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         About SV Heart Care Centre
+      H2 tags: 3 | H3 tags: 9
+
+   🖼️  IMAGES:
+      Total: 1 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - AboutPage
+
+   🔗 LINKS:
+      Internal: 9 | External: 1 | Tel: 2
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 angiogram.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 62/100
+   File Size: 10,131 bytes
+   Word Count: 395
+   Content/Code Ratio: 48.35%
+
+   📝 TITLE:
+      Expert Angiogram Test in Rajahmundry | Dr. AV Subbarao
+      ✅ Good length (54 chars)
+
+   📝 META DESCRIPTION:
+      Undergo a safe and highly accurate Angiogram in Rajahmundry at SV Heart Care Centre. Dr. AV Subbarao...
+      ✅ Good length (159 chars)
+
+   📋 HEADINGS:
+      ⚠️  Multiple H1 tags (2) - should be only 1
+      H2 tags: 1 | H3 tags: 6
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ❌ Missing - Add JSON-LD schema!
+
+   🔗 LINKS:
+      Internal: 10 | External: 4 | Tel: 3
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Schema markup
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 best-cardiologist-aryapuram.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 62/100
+   File Size: 6,176 bytes
+   Word Count: 291
+   Content/Code Ratio: 55.26%
+
+   📝 TITLE:
+      Heart Specialist near Aryapuram, Rajahmundry | SV Heart Care
+      ✅ Good length (60 chars)
+
+   📝 META DESCRIPTION:
+      Chest pain or breathlessness? SV Heart Care Centre provides Aryapuram residents with rapid 2D Echo, ...
+      ✅ Good length (149 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Expert Heart Care Near Aryapuram
+      H2 tags: 1 | H3 tags: 3
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - MedicalClinic
+
+   🔗 LINKS:
+      Internal: 1 | External: 2 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 best-cardiologist-kovvur.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 62/100
+   File Size: 12,178 bytes
+   Word Count: 565
+   Content/Code Ratio: 60.06%
+
+   📝 TITLE:
+      Best Cardiologist near Kovvur | Emergency Heart Hospital | SV Heart Care
+      ⚠️  Title too long (72 chars) - may be truncated in SERP
+
+   📝 META DESCRIPTION:
+      Looking for the best heart specialist near Kovvur? SV Heart Care is just across the Godavari bridge....
+      ⚠️  Description too long (173 chars) - may be truncated
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Advanced Heart Care forKovvur Residents
+      H2 tags: 3 | H3 tags: 2
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - MedicalClinic
+
+   🔗 LINKS:
+      Internal: 6 | External: 3 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 best-cardiologist-ravulapalem2.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 62/100
+   File Size: 10,977 bytes
+   Word Count: 436
+   Content/Code Ratio: 61.12%
+
+   📝 TITLE:
+      Heart Hospital near Ravulapalem | Best Cardiologist Dr. Subbarao
+      ✅ Good length (64 chars)
+
+   📝 META DESCRIPTION:
+      Gateway to Konaseema
+      ⚠️  Description too short (20 chars) - aim for 150-160
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Premier Heart Care forRavulapalem & Konaseema
+      H2 tags: 2 | H3 tags: 2
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - MedicalClinic
+
+   🔗 LINKS:
+      Internal: 6 | External: 3 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 blog.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 62/100
+   File Size: 11,888 bytes
+   Word Count: 865
+   Content/Code Ratio: 55.66%
+
+   📝 TITLE:
+      Heart Health Blog & Updates | SV Heart Care Centre Rajahmundry
+      ✅ Good length (62 chars)
+
+   📝 META DESCRIPTION:
+      Read the latest cardiac health tips, diet plans, and medical updates from Dr. Ankala Subbarao, the t...
+      ✅ Good length (146 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Patient Education Blog
+      H2 tags: 4 | H3 tags: 3
+
+   🖼️  IMAGES:
+      Total: 3 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - Blog
+
+   🔗 LINKS:
+      Internal: 9 | External: 0 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 doctor - Copy.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 62/100
+   File Size: 15,746 bytes
+   Word Count: 787
+   Content/Code Ratio: 58.72%
+
+   📝 TITLE:
+      Dr. Ankala V. Subbarao | Best Cardiologist in Rajahmundry | Gold Medalist
+      ⚠️  Title too long (73 chars) - may be truncated in SERP
+
+   📝 META DESCRIPTION:
+      Meet Dr. Ankala V. Subbarao, Chief Cardiologist at SV Heart Care. PGIMER Gold Medalist with 25+ year...
+      ✅ Good length (163 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Dr. Ankala V. Subbarao
+      H2 tags: 0 | H3 tags: 5
+
+   🖼️  IMAGES:
+      Total: 1 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - ProfilePage
+
+   🔗 LINKS:
+      Internal: 6 | External: 2 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 emergency-protocol.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 62/100
+   File Size: 11,345 bytes
+   Word Count: 455
+   Content/Code Ratio: 57.45%
+
+   📝 TITLE:
+      Heart Attack Emergency Protocol | SV Heart Care Rajahmundry
+      ✅ Good length (59 chars)
+
+   📝 META DESCRIPTION:
+      Experiencing a heart attack? Follow this emergency protocol while traveling to SV Heart Care Centre ...
+      ✅ Good length (148 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Patient Emergency Protocol
+      H2 tags: 1 | H3 tags: 3
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ❌ Missing - Add JSON-LD schema!
+
+   🔗 LINKS:
+      Internal: 6 | External: 2 | Tel: 2
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Schema markup
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 index2.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 62/100
+   File Size: 20,013 bytes
+   Word Count: 1,266
+   Content/Code Ratio: 47.99%
+
+   📝 TITLE:
+      Best Heart Hospital in Rajahmundry | SV Heart Care Centre | 24/7 Emergency
+      ⚠️  Title too long (74 chars) - may be truncated in SERP
+
+   📝 META DESCRIPTION:
+      Rated 4.9/5. SV Heart Care Centre is the best cardiac hospital in Rajahmundry, located behind RTC Co...
+      ✅ Good length (161 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Rajahmundry's Most TrustedHeart Hospital
+      H2 tags: 4 | H3 tags: 16
+
+   🖼️  IMAGES:
+      Total: 1 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - Unknown
+         - FAQPage
+
+   🔗 LINKS:
+      Internal: 17 | External: 2 | Tel: 2
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   ♿ ACCESSIBILITY ISSUES:
+      - Buttons may lack aria-labels
+
+   🔴 BROKEN LINKS:
+      - appointment.html
+
+────────────────────────────────────────────────────────────
+📄 index3.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 62/100
+   File Size: 23,063 bytes
+   Word Count: 1,533
+   Content/Code Ratio: 50.56%
+
+   📝 TITLE:
+      Best Heart Hospital in Rajahmundry | SV Heart Care Centre | 24/7 Emergency
+      ⚠️  Title too long (74 chars) - may be truncated in SERP
+
+   📝 META DESCRIPTION:
+      Rated 4.9/5. SV Heart Care Centre is the best cardiac hospital in Rajahmundry, located behind RTC Co...
+      ✅ Good length (161 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Rajahmundry's Most TrustedHeart Hospital
+      H2 tags: 4 | H3 tags: 17
+
+   🖼️  IMAGES:
+      Total: 3 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - Unknown
+         - FAQPage
+
+   🔗 LINKS:
+      Internal: 20 | External: 2 | Tel: 2
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🔴 BROKEN LINKS:
+      - appointment.html
+      - privacy-policy.html
+      - terms.html
+      - sitemap.xml
+
+────────────────────────────────────────────────────────────
+📄 indexn.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 62/100
+   File Size: 20,013 bytes
+   Word Count: 1,266
+   Content/Code Ratio: 47.99%
+
+   📝 TITLE:
+      Best Heart Hospital in Rajahmundry | SV Heart Care Centre | 24/7 Emergency
+      ⚠️  Title too long (74 chars) - may be truncated in SERP
+
+   📝 META DESCRIPTION:
+      Rated 4.9/5. SV Heart Care Centre is the best cardiac hospital in Rajahmundry, located behind RTC Co...
+      ✅ Good length (161 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Rajahmundry's Most TrustedHeart Hospital
+      H2 tags: 4 | H3 tags: 16
+
+   🖼️  IMAGES:
+      Total: 1 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - Unknown
+         - FAQPage
+
+   🔗 LINKS:
+      Internal: 17 | External: 2 | Tel: 2
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   ♿ ACCESSIBILITY ISSUES:
+      - Buttons may lack aria-labels
+
+   🔴 BROKEN LINKS:
+      - appointment.html
+
+────────────────────────────────────────────────────────────
+📄 ravulapalem.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 62/100
+   File Size: 10,977 bytes
+   Word Count: 436
+   Content/Code Ratio: 61.12%
+
+   📝 TITLE:
+      Heart Hospital near Ravulapalem | Best Cardiologist Dr. Subbarao
+      ✅ Good length (64 chars)
+
+   📝 META DESCRIPTION:
+      Gateway to Konaseema
+      ⚠️  Description too short (20 chars) - aim for 150-160
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Premier Heart Care forRavulapalem & Konaseema
+      H2 tags: 2 | H3 tags: 2
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - MedicalClinic
+
+   🔗 LINKS:
+      Internal: 6 | External: 3 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 services.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 62/100
+   File Size: 10,957 bytes
+   Word Count: 805
+   Content/Code Ratio: 54.4%
+
+   📝 TITLE:
+      Cardiac Services & Treatments in Rajahmundry | Angiography, Angioplasty
+      ⚠️  Title too long (71 chars) - may be truncated in SERP
+
+   📝 META DESCRIPTION:
+      Advanced cardiac treatments at SV Heart Care Centre. 24/7 emergency Angioplasty, same-day Angiograph...
+      ✅ Good length (167 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Advanced Cardiac Treatments
+      H2 tags: 4 | H3 tags: 0
+
+   🖼️  IMAGES:
+      Total: 3 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - Unknown
+
+   🔗 LINKS:
+      Internal: 6 | External: 0 | Tel: 2
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 shortness-of-breath-fatigue.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 62/100
+   File Size: 8,461 bytes
+   Word Count: 324
+   Content/Code Ratio: 67.62%
+
+   📝 TITLE:
+      Shortness of Breath & Fatigue Treatment Rajahmundry | SV Heart Care
+      ✅ Good length (67 chars)
+
+   📝 META DESCRIPTION:
+      Feeling tired or breathless? It could be your heart. Consult Dr. AV Subbarao for heart failure manag...
+      ✅ Good length (156 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Shortness of Breath & Fatigue Treatment Rajahmundry
+      H2 tags: 1 | H3 tags: 3
+
+   🖼️  IMAGES:
+      Total: 1 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ❌ Missing - Add JSON-LD schema!
+
+   🔗 LINKS:
+      Internal: 6 | External: 2 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Schema markup
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 2d-echo.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 56/100
+   File Size: 7,208 bytes
+   Word Count: 253
+   Content/Code Ratio: 54.33%
+
+   📝 TITLE:
+      Advanced 2D Echo with Color Doppler in Rajahmundry
+      ✅ Good length (50 chars)
+
+   📝 META DESCRIPTION:
+      Looking for the best 2D Echo test in Rajahmundry? SV Heart Care offers Advanced 2D Echo with Color D...
+      ✅ Good length (147 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Advanced 2D Echo with Color Doppler
+      H2 tags: 0 | H3 tags: 3
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ❌ Missing - Add JSON-LD schema!
+
+   🔗 LINKS:
+      Internal: 11 | External: 2 | Tel: 2
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Schema markup
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 angiogram-second-opinion.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 56/100
+   File Size: 8,368 bytes
+   Word Count: 298
+   Content/Code Ratio: 65.83%
+
+   📝 TITLE:
+      Angiogram Second Opinion Rajahmundry | Ethical Heart Advice - SV Heart Care
+      ⚠️  Title too long (75 chars) - may be truncated in SERP
+
+   📝 META DESCRIPTION:
+      Already have an Angiogram report? Get an honest second opinion from Dr. AV Subbarao. We help you avo...
+      ✅ Good length (160 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Angiogram Second Opinion Rajahmundry
+      H2 tags: 1 | H3 tags: 2
+
+   🖼️  IMAGES:
+      Total: 1 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ❌ Missing - Add JSON-LD schema!
+
+   🔗 LINKS:
+      Internal: 6 | External: 2 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Schema markup
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 best-cardiologist-danavaipeta.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 56/100
+   File Size: 6,054 bytes
+   Word Count: 268
+   Content/Code Ratio: 54.1%
+
+   📝 TITLE:
+      Best Cardiologist Near Danavaipeta, Rajahmundry | SV Heart Care
+      ✅ Good length (63 chars)
+
+   📝 META DESCRIPTION:
+      Live in Danavaipeta? SV Heart Care Centre in nearby Syamala Nagar provides premium, corporate-level ...
+      ✅ Good length (166 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Elite Cardiac Care for Danavaipeta
+      H2 tags: 1 | H3 tags: 3
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - MedicalClinic
+
+   🔗 LINKS:
+      Internal: 1 | External: 2 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 best-cardiologist-ravulapalem.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 56/100
+   File Size: 6,054 bytes
+   Word Count: 268
+   Content/Code Ratio: 54.1%
+
+   📝 TITLE:
+      Best Cardiologist Near Danavaipeta, Rajahmundry | SV Heart Care
+      ✅ Good length (63 chars)
+
+   📝 META DESCRIPTION:
+      Live in Danavaipeta? SV Heart Care Centre in nearby Syamala Nagar provides premium, corporate-level ...
+      ✅ Good length (166 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Elite Cardiac Care for Danavaipeta
+      H2 tags: 1 | H3 tags: 3
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - MedicalClinic
+
+   🔗 LINKS:
+      Internal: 1 | External: 2 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 chest-pain-heart-attack-treatment.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 56/100
+   File Size: 10,889 bytes
+   Word Count: 902
+   Content/Code Ratio: 61.07%
+
+   📝 TITLE:
+      Chest Pain Treatment Rajahmundry | Emergency Heart Care - Dr. AV Subbarao
+      ⚠️  Title too long (73 chars) - may be truncated in SERP
+
+   📝 META DESCRIPTION:
+      Chest pain or heart attack? Get an instant ECG at SV Heart Care, Syamala Nagar. Emergency cardiac sc...
+      ✅ Good length (162 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Chest Pain Treatment Rajahmundry
+      H2 tags: 1 | H3 tags: 3
+
+   🖼️  IMAGES:
+      Total: 1 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ❌ Missing - Add JSON-LD schema!
+
+   🔗 LINKS:
+      Internal: 6 | External: 2 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Schema markup
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 contact.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 56/100
+   File Size: 5,577 bytes
+   Word Count: 330
+   Content/Code Ratio: 46.3%
+
+   📝 TITLE:
+      Contact SV Heart Care | Heart Hospital Near RTC Complex, Rajahmundry
+      ✅ Good length (68 chars)
+
+   📝 META DESCRIPTION:
+      Contact SV Heart Care Centre, located behind the RTC Bus Complex in Rajahmundry. 24/7 Emergency Card...
+      ✅ Good length (151 chars)
+
+   📋 HEADINGS:
+      ❌ No H1 tag - Critical!
+      H2 tags: 1 | H3 tags: 0
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ✅ Present
+         - Cardiology
+
+   🔗 LINKS:
+      Internal: 1 | External: 0 | Tel: 0
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - H1 heading
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 ecg-holter-monitoring.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 56/100
+   File Size: 8,030 bytes
+   Word Count: 269
+   Content/Code Ratio: 66.97%
+
+   📝 TITLE:
+      ECG Center in Rajahmundry | Heart Palpitations & Holter Monitoring
+      ✅ Good length (66 chars)
+
+   📝 META DESCRIPTION:
+      Fast, digital ECG results in Syamala Nagar. Specialist care for palpitations and irregular heartbeat...
+      ✅ Good length (157 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         ECG Center in Rajahmundry
+      H2 tags: 1 | H3 tags: 2
+
+   🖼️  IMAGES:
+      Total: 1 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ❌ Missing - Add JSON-LD schema!
+
+   🔗 LINKS:
+      Internal: 6 | External: 2 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Schema markup
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 tmt-treadmill-test-price.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 56/100
+   File Size: 8,185 bytes
+   Word Count: 301
+   Content/Code Ratio: 67.29%
+
+   📝 TITLE:
+      TMT Test Price Rajahmundry | Heart Blockage Test - SV Heart Care Centre
+      ⚠️  Title too long (71 chars) - may be truncated in SERP
+
+   📝 META DESCRIPTION:
+      Detect silent blockages with a Computerised TMT (Treadmill Test) at SV Heart Care. Ethical heart tes...
+      ✅ Good length (149 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         TMT Test Price Rajahmundry
+      H2 tags: 1 | H3 tags: 3
+
+   🖼️  IMAGES:
+      Total: 1 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ❌ Missing - Add JSON-LD schema!
+
+   🔗 LINKS:
+      Internal: 6 | External: 2 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Schema markup
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 treadmill-test.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 56/100
+   File Size: 6,563 bytes
+   Word Count: 221
+   Content/Code Ratio: 57.06%
+
+   📝 TITLE:
+      Computerised TMT (Treadmill Test) in Rajahmundry
+      ✅ Good length (48 chars)
+
+   📝 META DESCRIPTION:
+      Detect heart blockages without surgery. Book a Computerised TMT (Treadmill Test) at SV Heart Care Ce...
+      ✅ Good length (152 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Computerised TMT: Non-Invasive Blockage Detection
+      H2 tags: 0 | H3 tags: 4
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ❌ Missing - Add JSON-LD schema!
+
+   🔗 LINKS:
+      Internal: 10 | External: 2 | Tel: 2
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Schema markup
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 chest-pain-evaluation.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 50/100
+   File Size: 7,556 bytes
+   Word Count: 256
+   Content/Code Ratio: 51.87%
+
+   📝 TITLE:
+      Chest Pain Evaluation in Rajahmundry | Is it Gas or Heart Pain?
+      ✅ Good length (63 chars)
+
+   📝 META DESCRIPTION:
+      Not sure if your chest pain is gastric or heart-related (Angina)? Get an expert Chest Pain Evaluatio...
+      ✅ Good length (139 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Expert Chest Pain Evaluation (Angina)
+      H2 tags: 0 | H3 tags: 6
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ❌ Missing - Add JSON-LD schema!
+
+   🔗 LINKS:
+      Internal: 10 | External: 2 | Tel: 3
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Schema markup
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 ecg-test.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 50/100
+   File Size: 6,505 bytes
+   Word Count: 216
+   Content/Code Ratio: 56.86%
+
+   📝 TITLE:
+      Emergency ECG & Cardiac Screening in Rajahmundry
+      ✅ Good length (48 chars)
+
+   📝 META DESCRIPTION:
+      Get an AI-based PC ECG for 100% accurate rhythm analysis at SV Heart Care Centre, Rajahmundry. Essen...
+      ✅ Good length (137 chars)
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Emergency Cardiac Screening (ECG)
+      H2 tags: 0 | H3 tags: 4
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ❌ Missing - Add JSON-LD schema!
+
+   🔗 LINKS:
+      Internal: 10 | External: 2 | Tel: 2
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Schema markup
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 emergency.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 44/100
+   File Size: 2,794 bytes
+   Word Count: 213
+   Content/Code Ratio: 51.43%
+
+   📝 TITLE:
+      24/7 Cardiac Emergency | Heart Attack Hospital Near Me | Rajahmundry
+      ✅ Good length (68 chars)
+
+   📝 META DESCRIPTION:
+      Experiencing chest pain? Head to SV Heart Care behind RTC Complex immediately. 24/7 Cath Lab ready. ...
+      ⚠️  Description too short (103 chars) - aim for 150-160
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         🚨 SUSPECT A HEART ATTACK?
+      H2 tags: 1 | H3 tags: 0
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ❌ Missing - Add JSON-LD schema!
+
+   🔗 LINKS:
+      Internal: 0 | External: 1 | Tel: 1
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Schema markup
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+────────────────────────────────────────────────────────────
+📄 paste this inside every footer of all pages.html
+────────────────────────────────────────────────────────────
+
+   SEO Score: 44/100
+   File Size: 1,747 bytes
+   Word Count: 220
+   Content/Code Ratio: 79.05%
+
+   📝 TITLE:
+      Patient Privacy Policy | DPDP Compliant | SV Heart Care
+      ✅ Good length (55 chars)
+
+   📝 META DESCRIPTION:
+      ❌ MISSING - Critical for SEO!
+
+   📋 HEADINGS:
+      ✅ 1 H1 tag
+         Patient Privacy Policy
+      H2 tags: 4 | H3 tags: 0
+
+   🖼️  IMAGES:
+      Total: 0 | Without Alt: 0
+
+   🏗️  SCHEMA MARKUP:
+      ❌ Missing - Add JSON-LD schema!
+
+   🔗 LINKS:
+      Internal: 0 | External: 0 | Tel: 0
+
+   ⚙️  TECHNICAL:
+      ✅ Viewport
+      ✅ Charset
+      ❌ Canonical
+      ❌ Open Graph
+      ❌ Twitter Cards
+      ❌ Favicon
+
+   ❌ MISSING ELEMENTS:
+      - Meta description
+      - Schema markup
+      - Canonical tag
+      - Open Graph tags
+
+   🐌 SPEED ISSUES:
+      - No lazy loading on images
+      - Scripts without defer/async
+
+   ♿ ACCESSIBILITY ISSUES:
+      - No ARIA labels found
+      - Buttons may lack aria-labels
+
+
+================================================================================
+📈 SUMMARY & PRIORITY FIXES
+================================================================================
+
+Average SEO Score: 62.5/100
+Total Pages Analyzed: 43
+
+🚨 CRITICAL ISSUES ACROSS SITE:
+   Pages missing titles: 0
+   Pages missing meta descriptions: 1
+   Pages missing H1 tags: 1
+   Pages missing schema markup: 13
+   Pages missing viewport: 0
+   Pages with broken internal links: 8
+
+🎯 TOP PRIORITY ACTIONS:
+   1. Add meta descriptions to 1 pages (Critical for CTR)
+   2. Add H1 tags to 1 pages (Critical for structure)
+   3. Add Schema markup to 13 pages (Rich snippets)
+   4. Fix 21 broken internal links across 8 pages
+
+💡 CONTENT OPPORTUNITIES:
+   Expand content on these pages (< 300 words):
+      - emergency.html (213 words)
+      - ecg-test.html (216 words)
+      - paste this inside every footer of all pages.html (220 words)
+      - treadmill-test.html (221 words)
+      - 2d-echo.html (253 words)
+      - chest-pain-evaluation.html (256 words)
+      - best-cardiologist-danavaipeta.html (268 words)
+      - best-cardiologist-ravulapalem.html (268 words)
+      - ecg-holter-monitoring.html (269 words)
+      - best-cardiologist-aryapuram.html (291 words)
+
+🆘 PAGES NEEDING IMMEDIATE ATTENTION (Score <50):
+   ❌ emergency.html (44/100)
+   ❌ paste this inside every footer of all pages.html (44/100)
